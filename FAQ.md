@@ -22,6 +22,7 @@ TG交流群组[https://t.me/ChatGPT_Telegram_Workers](https://t.me/ChatGPT_Teleg
 ### 4096问题 | This model's maximum context length is 4096 tokens.
 
 1. 开启自动裁剪功能，设置`AUTO_TRIM_HISTORY`值为`true`
+2. `MAX_HISTORY_LENGTH`值默认为`20`，可以根据实际使用情况调整，此处不建议低于4。
 
 ## OpenAI API 错误
 
