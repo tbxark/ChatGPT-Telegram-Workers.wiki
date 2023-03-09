@@ -13,6 +13,11 @@ TG交流群组[https://t.me/ChatGPT_Telegram_Workers](https://t.me/ChatGPT_Teleg
 
 3. 公共群和超过2000人的supergroup必须把机器人添加为管理员才能相应@机器人的消息
 
+4. 确保你设置了`TELEGRAM_BOT_NAME`，且顺序与`TELEGRAM_AVAILABLE_TOKENS`一致
+  - 假设`机器人A`名称为`A_bot`,机器人Token为`1000:aaaaaaa`
+  - 假设`机器人B`名称为`B_bot`,机器人Token为`2000:bbbbbbb`
+  - 则`TELEGRAM_AVAILABLE_TOKENS`应填`1000:aaaaaaa,2000:bbbbbbb`，而`TELEGRAM_BOT_NAME`填`A_bot,B_bot`
+
 ### 为什么机器人回复很慢
 
 - 有可能ChatGPT的API太火爆，响应效率降低。
