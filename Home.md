@@ -14,7 +14,7 @@ Deploy your own Telegram ChatGPT bot on Cloudflare Workers with ease.
 
 ## 常见问题
 
-跳转[FAQ]查看(https://github.com/TBXark/ChatGPT-Telegram-Workers/wiki/FAQ)
+跳转[FAQ](https://github.com/TBXark/ChatGPT-Telegram-Workers/wiki/FAQ)查看
 
  
 ***
